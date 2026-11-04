@@ -12,6 +12,9 @@ account, no cloud, no telemetry, no network access.
 > **Status: alpha, not audited.** Keyrust opens and saves real databases and is tested against
 > KeePassXC in CI, but it is young software. Keep backups of your database.
 
+**[Download for Windows, macOS and Linux](https://github.com/downlevel/keyrust/releases/latest)** ·
+[Verify the download](SECURITY.md#verifying-releases) · [Build from source](#building)
+
 ![The Keyrust vault: groups, entries and the details of an entry](docs/screenshots/vault.png)
 
 <p>
