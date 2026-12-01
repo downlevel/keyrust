@@ -79,7 +79,7 @@ Prices and eligibility change: check them when you sign up.
 | Option | Cost | Status in the workflow |
 |---|---|---|
 | [Azure Trusted Signing](https://learn.microsoft.com/azure/trusted-signing/) | Monthly subscription (about 10 USD/month at the time of writing); identity validation; eligibility for individuals depends on the country | **Wired**: set the secrets below |
-| [SignPath Foundation](https://signpath.org/) | Free for open-source projects, after an application | **Chosen, application pending.** Not wired yet: SignPath signs files uploaded to its service, so the workflow needs a signing step of its own. The [code signing policy](../README.md#code-signing-policy) it requires is in the README and linked from the release notes |
+| [SignPath Foundation](https://signpath.org/) | Free for open-source projects, after an application | Not wired: SignPath signs files uploaded to its service, so the workflow needs a signing step of its own. Applied in December 2026 and declined for lack of public visibility (stars, forks, external references); reapplying is welcome once the project is better known. The program requires a *Code signing policy* section on the home page (see commit `0cedb29`) |
 | OV/EV certificate from a certificate authority | Yearly fee; the key lives on a hardware token or a cloud HSM | Not wired: a hardware token cannot be used from GitHub's runners |
 
 Azure Trusted Signing uses [`trusted-signing-cli`](https://crates.io/crates/trusted-signing-cli)

@@ -144,30 +144,6 @@ refuses to open the app the first time: open *System Settings → Privacy & Secu
 *Open Anyway*. Some corporate computers do not allow unsigned software at all; there, build from
 source (below) or ask your administrator.
 
-## Code signing policy
-
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by
-[SignPath Foundation](https://signpath.org/).
-
-Windows code signing through SignPath Foundation is being set up: until a release's notes say
-that its Windows installers are signed, they are not. The certificate names SignPath Foundation
-as the publisher.
-
-Only installers built by this repository's [release workflow](.github/workflows/release.yml), on
-GitHub-hosted runners, from a tagged commit of `main`, are signed, and every signing request is
-approved by hand.
-
-| Role | Members |
-|---|---|
-| Committers and reviewers | [Mauro Giulivi (downlevel)](https://github.com/downlevel) |
-| Approvers | [Mauro Giulivi (downlevel)](https://github.com/downlevel) |
-
-Changes proposed by people who are not committers (pull requests) are reviewed by a committer
-before they are merged.
-
-**Privacy policy:** this program will not transfer any information to other networked systems
-unless specifically requested by the user or the person installing or operating it.
-
 ## Building
 
 Prerequisites for each OS are in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). In short:
