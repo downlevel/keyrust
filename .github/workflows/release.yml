@@ -455,7 +455,6 @@ jobs:
               *) echo "- Reproducibility check (Linux binary): not available." ;;
             esac
             echo "- Verify your download: https://github.com/${GITHUB_REPOSITORY}/blob/main/SECURITY.md#verifying-releases"
-            echo "- Code signing policy: https://github.com/${GITHUB_REPOSITORY}#code-signing-policy"
           } > "$RUNNER_TEMP/notes.md"
           cat "$RUNNER_TEMP/notes.md"
       - name: Create or update the draft release
